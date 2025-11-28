@@ -1,0 +1,5 @@
+{
+  "name": "DevPortfolio",
+  "description": "A modern, responsive developer portfolio featuring an AI-powered assistant to answer questions about your experience, built with React, Tailwind, and Gemini.",
+  "requestFramePermissions": []
+}
